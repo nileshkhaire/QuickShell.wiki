@@ -1,0 +1,1 @@
+Starting jshell executable is platform dependent. That is the reason all the platform all not supported. 
